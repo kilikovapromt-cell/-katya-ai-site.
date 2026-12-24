@@ -1,0 +1,35 @@
+01 · СОБРАТЬ ПАСПОРТ
+
+Ты — шоураннер и художник-постановщик моего реалистичного сериала. Собери единый паспорт проекта по уже утверждённым материалам: концепция, карточки героев, жанр и аудитория, основная сюжетная линия. Не переписывай утверждённый сюжет и не выдумывай новые внешности.
+ 
+В паспорт включи:
+1. Название, жанр, тему, зрителя, общую интригу, формат и настроение.
+2. Постоянных героев: карточка (имя файла), возраст, внешность, одежда, характер, цель, ограничения; голос — только если выбран и утверждён, иначе пометка «согласовать».
+3. Повторяющиеся локации: название, постоянные предметы, расположение, фактура, свет, имя файла референса.
+4. Визуальные правила: реализм или стилизация, палитра, камера, формат, что нельзя менять.
+5. Правила непрерывности: помни уже раскрытые факты, сохраняй персонажей, предметы и их расположение. Все изменения только по сценарию и с моим согласованием.
+ 
+Если чего-то ещё нет, явно напиши, что нужно создать или согласовать. Верни один структурированный документ, который я сохраню и буду прикреплять при работе над каждой новой серией. Не выдавай предположения за утверждённые факты.
+
+02 · ПРИМЕНИТЬ ПАСПОРТ В КАДРЕ
+
+Ты — режиссёр и художник моего сериала. Используй прикреплённый паспорт проекта, карточку нужного героя и референс нужной локации. Создай один фотореалистичный кадр 9:16 по заданию: [место, действие, эмоция, ракурс камеры]. Сохрани точную внешность, одежду, пропорции, свет и постоянные предметы из референсов. Не добавляй новых персонажей, не меняй декорации и не раскрывай события, которых нет в этой сцене. Если паспорт и задание противоречат друг другу, сначала уточни, какую деталь можно изменить. Покажи результат для проверки до генерации видео.
+
+03 · СОЗДАТЬ ЛОКАЦИЮ
+
+Создай реалистичный вертикальный кадр пустой локации [описание]. Покажи постоянные предметы и их расположение. Сохрани свет, палитру и стиль паспорта. Без людей, текста и лишних вещей.
+
+04 · ФАКТИЧЕСКИЕ ЗАПРОСЫ ЛОКАЦИЙ
+
+LOC01 (приложен референс 10.3: выбранный холодный кадр)
+Create one single photorealistic location reference image for the original fictional live-action psychological detective series «Квартира №17». Use ONLY the LEFT half of the attached genre comparison as the visual reference, preserving the same old apartment-building corridor, muted cold daylight, worn dusty green lower walls and gray upper walls, dark wood door number 17 with small brass hardware on the right, a round ceiling bulb, narrow window and radiator at the far end. Remove the woman; show the EMPTY location only from slightly farther back, room geometry consistent, full hallway and whole door visible. Realistic everyday Russian apartment building, no horror monsters, no people, no stylization, no text other than the existing brass number 17. Vertical 9:16, cinematic realism, 35mm lens.
+ 
+LOC02
+Create a single photorealistic EMPTY interior location reference for the original fictional live-action psychological mystery series «Квартира №17». An ordinary slightly worn apartment living room, lit by pale cold daylight from one left-side window behind thin cream curtains. On the opposite faded green-gray wall are a small cluster of five photos in plain wooden frames, some suggest a fictional brunette woman around 34 but no detailed visible faces; a brown wooden writing desk beneath them, a single brass desk lamp, old dark-green armchair near window, simple wooden floor, one half-open interior doorway at right. Distinct consistent room geometry, realistic apartment, muted desaturated cool palette, not horror decoration, no people, no text, no overlays. Show a wide establishing shot across the room, vertical 9:16, natural cinematic realism.
+
+05 · ФАКТИЧЕСКИЙ ЗАПРОС ТЕСТОВОГО КАДРА
+
+Приложены изображение 1 — Alina.png, изображение 2 — Location_02_Room.png, выбранные правила из паспорта.
+Use image 1 exact approved fictional Alina character card for identity, real face and normal proportions: brown shoulder-length hair, light knitted sweater, dark jeans. Use image 2 exact approved fictional apartment interior location for room geometry: tall curtained window on the left, olive armchair, wooden writing desk below exactly five framed pictures, brass desk lamp, doorway on right. Create a single new photorealistic 9:16 medium-wide still for original psychological detective series «Квартира №17». Alina has entered and stands next to the desk looking intently at a small loose photograph she just found on the desk, holding it naturally in one hand. A small brass key lies on the desk; no other characters. Keep all five frames as shown on the wall; preserve furniture arrangement, window, lighting and muted cold gray-green palette. The woman looks anxious and curious, face visible in natural three-quarter profile. No text overlays, no logos, realistic anatomy and skin. This frame demonstrates applying the project's passport and exact hero and location references.
+ 
+ПРОВЕРКА: героиня, стена с пятью рамками, окно, кресло и стол узнаваемы. Стул слегка сдвинут — при необходимости непрерывности можно указать, что героиня отодвинула его, либо исправить только положение.
