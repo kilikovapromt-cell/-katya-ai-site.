@@ -1,0 +1,22 @@
+ГОТОВЫЕ ВИДЕОПРОМПТЫ · КВАРТИРА №17 · СЕРИЯ 1 «КЛЮЧ»
+В Google Flow (https://flow.google.com): Video → Frames → Start.
+У каждой сцены сначала выбери соответствующее изображение через Start → Upload media (если ещё не загружено) → Add to prompt. В поле What do you want to create? вставь только английский абзац соответствующей сцены; номер, название и инструкция файла не входят в поле. В примере: Omni 1.2 Flash, 9:16, 360p, 8 с, x1. Цена проверяется перед запуском. Четыре клипа уже были сгенерированы и скачаны на этих настройках.
+Исходные кадры:
+01 Hook_01_Key.png
+02 Episode01_Door.png
+03 Passport_scene.png
+04 Episode01_Photo.png
+
+01 · УЛИКА
+Photorealistic live-action psychological mystery. Extreme close-up. A natural female hand in a cream knitted sweater sleeve lifts the exact aged brass key with its numbered metal tag 17 out of the wooden box. A small metallic clink. Alina's offscreen voice in Russian asks quietly: «Что это за ключ?» No additional speech. Camera stays still; keep the same key, tag, hand proportions, box, light and cool muted style. No text overlays, no logos, no music.
+ 
+02 · ПОДЪЕЗД
+Same photorealistic woman, exact face, age, chestnut hair, cream knitted sweater and dark jeans. She stands at dark wooden door number 17, compares the numbered brass key to the door, gently inserts it, turns it, opens the door only slightly. Camera stays at a natural medium angle, face and hand visible. Same corridor layout and cold light. Natural breath, click of lock, no dialogue. No music or text overlays, no new people. Keep one continuous shot.
+ 
+03 · КВАРТИРА
+Maintain exact realistic identity and same cream sweater. Alina stands at the writing desk in apartment 17. She is already holding the loose print in the first frame, and the brass key lies on the desk. She studies the five pictures on the wall and turns the loose photograph slightly toward the window light. Do not make her put down or pick up the photo again; the key stays on the desk. Keep the room layout, five frames, window left, door right, lamp and armchair. Hold her expression and hands in view; quiet room sound and the paper rustling only. No dialogue, music, subtitles or new characters. Keep coherent movements, no props teleporting.
+ 
+04 · ФОТОГРАФИЯ
+Alina holds the print at a natural angle toward herself in the corrected side-view reference, recognizes herself, alternates her gaze between the photo and room, freezes in restrained shock. Say exactly in Russian: «Это же я…» in a quiet natural female voice. Only Alina speaks. Show her face and photograph in a single close-medium shot. Do not alter face, sweater, room, number of fingers or photo subject. Hold after the words for the edit. No extra speech, captions, music or added characters.
+ 
+Проверка после каждого клипа: качество, лицо и одежда, ключ/фото, геометрия мест, порядок действия, понятность голоса. Держи исходники и промпты вместе. Если речь с ошибками, оставь натуральные звуки и озвучь позже утверждённым голосом. Монтаж сцены и финальное затемнение выполняются отдельным этапом, не генератором.
